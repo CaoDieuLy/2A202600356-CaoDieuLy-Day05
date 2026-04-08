@@ -1,0 +1,3 @@
+﻿D:\Vin\assignments\Day-3-Lab-Chatbot-vs-react-agent\.git
+D:\Vin\assignments\Day02-AI-Product-Labs\.git
+D:\Vin\assignments\Day05-AI-Product-Labs\.git
